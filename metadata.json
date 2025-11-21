@@ -1,0 +1,7 @@
+{
+  "name": "LinguaFlow - Live AI Tutor",
+  "description": "A real-time language learning companion powered by Gemini 2.5 Live API. Practice conversations in multiple languages with an AI partner.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
